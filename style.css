@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #302C42;
+    font-family: "Montserrat", sans-serif;
+}
+
+    
+*--------------------------------------------------------TEXTE--------------------------------------------------------------------*/
+.suppuce{
+    list-style-type: none;
+}
+
+.no-line{
+    text-decoration: none;
+}
+
+.bold{
+    font-weight: 800;
+}
+
+.txt-center{
+    text-align: center;
+}
+
+.majuscule{
+    text-transform: uppercase;
+}
+
+/*----------------------------------------------------CLASSE DE TAILLE------------------------------------------------------*/
+.w-100{
+    width: 100%;
+}
+
+.w-50{
+    width: 50%;
+}
+
+.w-48{
+    width: 48%;
+}
+
+.w-30{
+    width: 30%;
+}
+
+.w-20{
+    width: 20%;
+}
+
+.w-10{
+    width: 10%;
+}
+
+.w-1{
+    width: 1px;
+}
+
+.gap100{
+    gap: 100px;
+}
+
+.gap50{
+    gap: 50px;
+}
+
+.gap30{
+    gap: 30px;
+}
+
+.gap10{
+    gap: 10px;
+}
+
+/*-----------------------------------------------------------FLEX-BOX------------------------------------------------------*/
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+.center-ver{
+    align-items: center;
+}
+
+.center-orh{
+    justify-content: center;
+}
+
+.change-a{
+    display: inline-block;
+}
+/*--------------------------------------------------------MARGIN ET PADDING----------------------------------------------------------*/
+.mgt128{
+    margin-top: 128px;
+}
+
+.mgt50{
+    margin-top: 50px;
+}
+
+.mgt30{
+    margin-top: 30px;
+}
+
+.mgt15{
+    margin-top: 25px;
+}
+
+.mgb128{
+margin-bottom: 128px;
+}
+
+.mgb50{
+margin-bottom: 50px;
+}
+
+.mgb30{
+    margin-bottom: 30px;
+}
+
+.mgb15{
+    margin-bottom: 15px;
+}
+
+.p20-40{
+    padding: 20px 40px;
+}
+/*----------------------------------------------------CONTAINER----------------------------------------------*/
+.container1000{
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*----------------------------------------------------CLASSE COULEUR------------------------------------------*/
+.txt-white{
+    color: #FFFFFF;
+}
+
+.txt-black{
+    color: black;
+}
+
+.txt-purple{
+    color: #C0B7E8;
+}
+
+.bg-div-sep{
+    background-color: #C0B7E854;
+}
+
+.bg-blackpurple{
+    background-color: #3A3456F2
+}
+
+/*-------------------------------------------------CLASSE CARD ET BOUTTON------------------------------------------*/
+.card-section3{
+    background-color: #3A3456F2;
+    border-radius: 150px;
+    padding: 40px 40px;
+}
