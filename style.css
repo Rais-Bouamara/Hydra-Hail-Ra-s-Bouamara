@@ -34,6 +34,14 @@
     width: 100%;
 }
 
+.w-80{
+    width: 80%;
+}
+
+.w-70{
+    width: 70%;
+}
+
 .w-50{
     width: 50%;
 }
@@ -42,8 +50,20 @@
     width: 48%;
 }
 
+.w-40{
+    width: 40%;
+}
+
 .w-30{
     width: 30%;
+}
+
+.w-25{
+    width: 25%;
+}
+
+.w-23{
+    width: 23%;
 }
 
 .w-20{
@@ -84,20 +104,29 @@
     justify-content: space-between;
 }
 
-.center-ver{
-    align-items: center;
+.space-around{
+    justify-content: space-around;
 }
 
 .center-orh{
+    align-items: center;
+}
+
+.center-ver{
     justify-content: center;
 }
 
 .change-a{
     display: inline-block;
 }
+
 /*--------------------------------------------------------MARGIN ET PADDING----------------------------------------------------------*/
 .mgt128{
     margin-top: 128px;
+}
+
+.mgt80{
+    margin-top: 80px;
 }
 
 .mgt50{
@@ -110,6 +139,10 @@
 
 .mgt15{
     margin-top: 25px;
+}
+
+.mgt10{
+    margin-top: 10px;
 }
 
 .mgb128{
@@ -126,6 +159,26 @@ margin-bottom: 50px;
 
 .mgb15{
     margin-bottom: 15px;
+}
+
+.mgl-25{
+    margin-left: 25%;
+}
+
+.mgl-15{
+    margin-left: 15%;
+}
+
+.mgl-10{
+    margin-left: 10%;
+}
+
+.mgl-8{
+    margin-left: 8%;
+}
+
+.mgl-5{
+    margin-left: 5%;
 }
 
 .p20-40{
@@ -156,12 +209,85 @@ margin-bottom: 50px;
 }
 
 .bg-blackpurple{
-    background-color: #3A3456F2
+    background-color: #3A3456F2;
 }
 
+.bg-degrader{
+    background-color: #211E2E ;
+}
+
+.bg-imagerond{
+    background-color:#211E2E ;
+    border-radius: 100px 100px 100px 100px;
+    padding: 10px;
+}
+
+.bg-image-hero{
+    background-color: #211E2E;
+    padding: 10px;
+    border-radius: 100px 100px 100px 250px;
+}
+
+.bg-image-bandeau{
+    background-image: url(asset/bandeau.png);
+    background-repeat: no-repeat;
+    border-radius: 420px;
+    height: 450px;
+    padding: 50px 50px;
+}
 /*-------------------------------------------------CLASSE CARD ET BOUTTON------------------------------------------*/
 .card-section3{
     background-color: #3A3456F2;
     border-radius: 150px;
     padding: 40px 40px;
+}
+
+.card-degrader{
+  background: radial-gradient(circle, #3A3456F2 0%, #211E2E 40%, #211E2E 100%);
+    border-radius: 20px;
+    padding: 25px 20px;
+}
+
+.btn-degrader{
+    background: linear-gradient(to right, #8176AF, #C0B7E8);
+    padding: 18px 35px;
+    border-radius: 30px;
+}
+
+.btn-degrader-header{
+    background: linear-gradient(to right, #8176AF, #C0B7E8);
+    padding: 18px 20px;
+    border-radius: 30px;
+}
+
+.btn-header{
+    background-color: #302C42;
+    border-radius: 30px;
+    border: solid 3px white;
+    padding: 15px 20px;
+}
+
+/*-------------------------------------------------TAILLE DE POLICE------------------------------------------*/
+.size12{
+    font-size: 12px;
+}
+
+.size14{
+    font-size: 14px;
+}
+
+.size16{
+    font-size: 16px;
+}
+
+.size24{
+    font-size: 24px;
+}
+
+.size36{
+    font-size: 36px;
+}
+
+.txt-fin{
+    font-weight: lighter;
 }
