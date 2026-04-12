@@ -3,7 +3,6 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-    background-color: #302C42;
     font-family: "Montserrat", sans-serif;
 }
 
@@ -42,6 +41,10 @@
     width: 70%;
 }
 
+.w-55{
+    width: 55%;
+}
+
 .w-50{
     width: 50%;
 }
@@ -54,12 +57,20 @@
     width: 40%;
 }
 
+.w-35{
+    width: 35%;
+}
+
 .w-30{
     width: 30%;
 }
 
 .w-25{
     width: 25%;
+}
+
+.w-24{
+    width: 24%;
 }
 
 .w-23{
@@ -76,6 +87,14 @@
 
 .w-1{
     width: 1px;
+}
+
+.gap190{
+    gap: 190px;
+}
+
+.gap150{
+    gap: 150px;
 }
 
 .gap100{
@@ -182,11 +201,11 @@ margin-bottom: 50px;
 }
 
 .p20-40{
-    padding: 20px 40px;
+    padding: 20px 0px;
 }
 /*----------------------------------------------------CONTAINER----------------------------------------------*/
-.container1000{
-    max-width: 1000px;
+.container1200{
+    max-width: 1200px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -232,12 +251,27 @@ margin-bottom: 50px;
     background-image: url(asset/bandeau.png);
     background-repeat: no-repeat;
     border-radius: 420px;
-    height: 450px;
-    padding: 50px 50px;
+    padding: 35px 100px;
+}
+
+.bg-body{
+    background-color: #302C42;
+}
+
+.bg-btn-rond{
+    background-color: #211E2E;
+    padding: 10px;
+    border-radius: 50%;
+
+   
+}
+
+.color-line{
+    background-color: #C0B7E854;
 }
 /*-------------------------------------------------CLASSE CARD ET BOUTTON------------------------------------------*/
 .card-section3{
-    background-color: #3A3456F2;
+    background: radial-gradient(circle, #3A3456F2 0%, #211E2E 40%, #211E2E 100%);
     border-radius: 150px;
     padding: 40px 40px;
 }
@@ -267,6 +301,12 @@ margin-bottom: 50px;
     padding: 15px 20px;
 }
 
+.btn-rond{
+    width: 60px;
+  height: 60px;
+  border-radius: 50%; /* rend le bouton rond */
+  background: linear-gradient(to right, #8176AF, #C0B7E8);
+}
 /*-------------------------------------------------TAILLE DE POLICE------------------------------------------*/
 .size12{
     font-size: 12px;
@@ -290,4 +330,9 @@ margin-bottom: 50px;
 
 .txt-fin{
     font-weight: lighter;
+}
+
+/*-------------------------------------------------CLASS DE DEPLACEMENT------------------------------------------*/
+.moove-a{
+    transform: translate(501px, 65px);
 }
