@@ -318,12 +318,16 @@ margin-bottom: 50px;
     background-image: url(asset/courbes\ footer.png);
     background-position: -246px -245px;
     background-repeat: no-repeat;
+    position: absolute;
+    z-index: -1;
 }
 
 .line-header{
     background-image: url(asset/courbes\ hero.png);
     background-position: 0px 0px ;
     background-repeat: no-repeat;
+    position: absolute;
+    z-index: -1;
 }
 
 .line-hero{
@@ -394,6 +398,7 @@ margin-bottom: 50px;
     background: radial-gradient(circle, #3A3456F2 0%, #211E2E 40%, #211E2E 100%);
     border-radius: 40px;
     padding: 50px 50px;
+    z-index: 300px;
 }
 
 .btn-degrader{
